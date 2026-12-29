@@ -1,0 +1,20 @@
+{
+  "name": "demo-flows",
+  "private": true,
+  "description": "Shared Field desk demo UI flows for Fanny Flutter and web demos",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "manifest": "node scripts/generate-manifest.mjs",
+    "manifest:check": "node scripts/generate-manifest.mjs --check",
+    "validate": "node scripts/validate.mjs",
+    "ci": "npm run validate"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}
