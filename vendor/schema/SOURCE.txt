@@ -1,0 +1,11 @@
+Fanny Flow Format 1.0 JSON Schema
+==================================
+
+File: 1.0.json
+
+Source repository: https://github.com/fannyflows/fanny
+Source path:       spec/schema/1.0.json
+Pinned commit:     b9b8748c8141fc25f13f8aaf02bc2b6decdd7daf
+
+This copy is vendored so CI validation does not depend on a live fetch.
+When bumping the schema, update 1.0.json and this pin note together.
